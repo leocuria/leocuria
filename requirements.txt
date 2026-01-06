@@ -1,0 +1,25 @@
+# Sephora Brazil Scraper - Dependencies
+# =====================================
+
+# HTTP requests
+requests>=2.31.0
+
+# HTML parsing
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+
+# Data manipulation
+pandas>=2.0.0
+
+# Progress bar
+tqdm>=4.66.0
+
+# Selenium (optional - for JavaScript rendered content)
+selenium>=4.15.0
+webdriver-manager>=4.0.0
+
+# For existing beauty_hair_analysis.py
+opencv-python>=4.8.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+reportlab>=4.0.0
